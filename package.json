@@ -1,0 +1,9 @@
+{
+  "name": "apex-advertising-bot",
+  "version": "2.0.0",
+  "description": "Apex Advertising - tickets, giveaways, infractions, promotions, verification, prison appeals and AI security (Discord Components V2)",
+  "main": "start.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node start.js" },
+  "dependencies": { "discord.js": "^14.22.1", "dotenv": "^16.4.5", "undici": "^6.19.8" }
+}

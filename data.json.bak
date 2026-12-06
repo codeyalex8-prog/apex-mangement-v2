@@ -1,0 +1,188 @@
+{
+  "giveaways": {},
+  "tickets": {
+    "1579257606709452860": {
+      "userId": "1444276604938489886",
+      "service": "High Rank Support",
+      "slug": "hr",
+      "number": 1,
+      "status": "closed",
+      "createdAt": 1796594755029,
+      "claimedBy": null,
+      "emoji": "shield",
+      "pingRole": "1567477873684783174",
+      "fields": [
+        [
+          "User",
+          "<@1444276604938489886>"
+        ],
+        [
+          "Category",
+          "High Rank Support"
+        ]
+      ],
+      "reason": "cooldxd",
+      "kind": "ticket",
+      "priority": "low",
+      "eta": null,
+      "panelId": "1579257610580926506",
+      "aiSummary": "User requested high rank support with reason cooldxd.",
+      "lastMsg": 1796594796636,
+      "reminded": false,
+      "lastBy": "client",
+      "closedAt": 1796594862796
+    }
+  },
+  "stats": {},
+  "notes": {},
+  "reminders": [],
+  "verify": {
+    "unverifiedId": "1567592515698163833",
+    "verifiedId": "1579243526045306900",
+    "channelId": "1579253918007955486",
+    "panelId": "1579254033724477653"
+  },
+  "verified": {},
+  "verifyPending": {},
+  "counters": {
+    "hr": 1
+  },
+  "infractions": {},
+  "promotions": {},
+  "strikes": {},
+  "history": {},
+  "jailed": {},
+  "appeals": {},
+  "prison": {
+    "roleId": "1579244448720617614",
+    "channelId": "1579253658908885203",
+    "categoryId": "1579253657101410334",
+    "panelId": "1579253795588677783"
+  },
+  "tempbans": {},
+  "deleted": {
+    "channels": [],
+    "roles": []
+  },
+  "lockedChannels": [],
+  "settings": {
+    "automod": true,
+    "antinuke": true,
+    "ai": true,
+    "level": "medium",
+    "lockdown": false,
+    "presence": {
+      "status": "online",
+      "activity": "",
+      "type": "playing"
+    }
+  },
+  "apex": {
+    "qotd": {
+      "last": 1796594580710,
+      "queue": [],
+      "used": [
+        "What’s a bizarre ad jingle that still lives rent-free in your head today?"
+      ]
+    },
+    "count": {
+      "n": 0,
+      "last": null
+    },
+    "quota": {
+      "1444276604938489886": {
+        "20793": 21
+      },
+      "778085975380983828": {
+        "20793": 4
+      },
+      "1476689123325776084": {
+        "20793": 14
+      },
+      "1327164543444582482": {
+        "20793": 2
+      },
+      "1034217112740302848": {
+        "20793": 6
+      },
+      "1516200342528987146": {
+        "20793": 11
+      },
+      "1405321006691909704": {
+        "20793": 1
+      },
+      "1495418148923379762": {
+        "20793": 2
+      },
+      "1126607736994529402": {
+        "20793": 4
+      }
+    },
+    "queue": {
+      "items": [],
+      "msg": null
+    },
+    "blacklist": [],
+    "bump": {
+      "last": 1796594966758,
+      "count": 1,
+      "remind": {
+        "channelId": "1578384757236957326",
+        "at": 1796602166758
+      }
+    },
+    "ads": {
+      "paidads": 0,
+      "ourad": 0,
+      "partnerships": 0
+    }
+  },
+  "extras": {
+    "afk": {},
+    "snipes": {
+      "1570247604783284234": {
+        "author": "vrothebest",
+        "text": "and messages",
+        "at": 1796595182565
+      }
+    }
+  },
+  "levels": {
+    "1444276604938489886": {
+      "msgs": 14,
+      "level": 3
+    },
+    "778085975380983828": {
+      "msgs": 2,
+      "level": 1
+    },
+    "1476689123325776084": {
+      "msgs": 13,
+      "level": 3
+    },
+    "1327164543444582482": {
+      "msgs": 2,
+      "level": 1
+    },
+    "1034217112740302848": {
+      "msgs": 5,
+      "level": 1
+    },
+    "1516200342528987146": {
+      "msgs": 11,
+      "level": 3
+    },
+    "1405321006691909704": {
+      "msgs": 1,
+      "level": 1
+    },
+    "1495418148923379762": {
+      "msgs": 2,
+      "level": 1
+    },
+    "1126607736994529402": {
+      "msgs": 3,
+      "level": 1
+    }
+  }
+}
